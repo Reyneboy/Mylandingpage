@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reyneboy Camague</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <header id="home">
+    <div class="container">
+      <a class="logo" href="#home">REYNEBOY<span>.</span></a>
+
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero: slideshow background, text left, photo right -->
+    <section class="hero">
+      <div class="slides">
+        <div class="track">
+        <div class="mySlides"><img src="image/searching.webp" alt="Continuous learning background"></div>
+        <div class="mySlides"><img src="image/communication.jpg" alt="Data analysis background"></div>
+        <div class="mySlides"><img src="image/evaluating info.jpg" alt="Future of web development background"></div>
+        <div class="mySlides"><img src="image/navigating.webp" alt="Graphic design background"></div>
+        </div>
+      </div>
+
+      <button class="prev" onclick="changeSlide(-1)" asria-label="Previous slide">&#10094;</button>
+      <button class="next" onclick="changeSlide(1)" aria-label="Next slide">&#10095;</button>
+
+      <div class="container">
+        <div class="intro">
+          <h2>Hello, I'm</h2>
+          <h1>Reyneboy Camague</h1>
+          <div class="role">Aspiring Web Developer</div>
+          <p>Welcome to my personal portfolio! I am a student who loves learning how to build clean, simple and useful websites.</p>
+          <div class="buttons">
+            <a class="btn" href="#contact">Hire Me</a>
+            <a class="btn outline" href="#projects">My Projects</a>
+          </div>
+        </div>
+
+        <div class="photo">
+          <img src="image/profile.jpg" alt="Portrait of Reyneboy Camague">
+        </div>
+      </div>
+
+      <div class="dots">
+        <button class="dot" onclick="showSlide(0); startSlideshow()" aria-label="Go to slide 1"></button>
+        <button class="dot" onclick="showSlide(1); startSlideshow()" aria-label="Go to slide 2"></button>
+        <button class="dot" onclick="showSlide(2); startSlideshow()" aria-label="Go to slide 3"></button>
+        <button class="dot" onclick="showSlide(3); startSlideshow()" aria-label="Go to slide 4"></button>
+      </div>
+    </section>
+
+    <section class="bottom-section" id="skills">
+
+    <div class="skills-box">
+
+        <div class="section-title">
+            <h3>
+                <span class="line"></span>
+                My Skills
+            </h3>
+            <span>What I Can Do</span>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <img src="image/searching.webp" alt="Searching online">
+                <div class="skill-info">
+                    <h4>Searching online</h4>
+                    <p>Using search engines efficiently to find reliable information.</p>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <img src="image/communication.jpg" alt="Communication">
+                <div class="skill-info">
+                    <h4>Communication</h4>
+                    <p>Sending emails, using messaging apps, and participating in online communities.</p>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <img src="image/evaluating info.jpg" alt="Evaluating information">
+                <div class="skill-info">
+                    <h4>Evaluating information</h4>
+                    <p>Checking credibility, accuracy, and bias of online content—an essential</p>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <img src="image/navigating.webp" alt="Navigating websites">
+                <div class="skill-info">
+                    <h4>Navigating websites</h4>
+                    <p>Understanding hyperlinks, menus, and online forms.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+    <section class="block" id="projects">
+      <div class="container">
+        <h3 class="title">Projects</h3>
+        <div class="cards">
+          <div class="card"><h5>Personal Portfolio</h5><p>This website, built with HTML, CSS and JavaScript.</p></div>
+          <div class="card"><h5>Coming Soon</h5><p>More projects will be added here as I learn.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="block" id="contact">
+    <div class="container">
+
+        <div class="contact-section">
+
+            <h2 class="title">Contact Me</h2>
+
+            <p class="subtitle">
+                Get to know me and feel free to connect with me.
+            </p>
+
+            <div class="contact-content">
+
+                <div class="about-info">
+                    <h3>About Me</h3>
+
+                    <p>
+                        Hello! I'm Reyneboy Camague, a Bachelor of Science in Computer Science student who is passionate about technology, creativity, and web development.
+                    </p>
+
+                    <p>
+                        I enjoy learning new programming languages, exploring different technologies, and creating simple, functional, and user-friendly websites. I am continuously improving my skills and looking forward to gaining more experience in the field of computer science.
+                    </p>
+                </div>
+
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+
+                    <p>
+                        Have a question, project idea, or opportunity? Feel free to reach out!
+                    </p>
+
+                    <ul class="contact-list">
+                        <li><strong>Name:</strong> Reyneboy Camague</li>
+                        <li><strong>Email:</strong> camaguereyneboy@gmial.com</li>
+                        <li><strong>Location:</strong> Philippines</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+  </main>
+
+  <footer>© 2026 Reyneboy Camague</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
